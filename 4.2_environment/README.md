@@ -19,6 +19,7 @@ First, choose:
 ## 2) Case A — Data‑centre operator: <Operator name>
 
 ### 2.1 What they report (energy, carbon by scope, water)
+Energy: Google experienced its largest load growth in history, with global electricity consumption jumping 37% year-over-year due to AI infrastructure expansion. For the ninth consecutive year, Google matched 100% of its global electricity consumption with renewable energy purchases (contracting over 12 GW of net-new clean energy in 2025) and maintained a fleet-wide average data center PUE of 1.09.Carbon by Scope: While operational emissions (Scope 1 and Scope 2 market-based) fell by 2% year-over-year, Google’s lead metric—total ambition-based emissions—rose 18% over 2024 (and 81% above its 2019 baseline) to roughly 14.5 million metric tons of $\text{CO}_2\text{e}$. Nearly 80% of this footprint comes from Scope 3 supply chain emissions, which surged 25% due to data center construction, capital equipment, and hardware manufacturing on carbon-intensive grids. (Note: Scope 2 location-based emissions remain substantially higher than market-based figures because physical local grids are not yet fully decarbonized).Water: Google consumed 10.9 billion gallons of water across its data centers and offices in 2025. Through 165 community watershed projects, it replenished approximately 7.7 billion gallons—representing 78% of its freshwater consumption toward its 2030 goal of 120% replenishment.
 14.5 million tonnes of carbon
 37% more electricity.
 But that is not the same as saying Google's climate impact fell overall. The report's own lead carbon metric, total ambition-based emissions, rose to about 14.5 million tonnes of carbon dioxide equivalent. The same report says that figure was 18% higher than 2024 and 81% above the 2019 base year.
@@ -26,13 +27,12 @@ Google says it matched 100% of its electricity consumption with renewable energy
 
 
 ### 2.2 LB vs MB in practice (2–4 sentences)
-In practice, the distinction between "lb" and "lbs" is crucial for accurate weight measurements. "lb" is used for singular quantities, such as "1 lb of sugar," while "lbs" is used for plural quantities, like "5 lbs of flour." This distinction is important in various contexts, from cooking to science, where precise weight measurement is key. The choice between "lb" and "lbs" depends on the number of pounds being referred to.
-
+In practice, Location-Based (LB) accounting measures the actual physical greenhouse gas intensity of the regional power grids where Google's data centers operate, whereas Market-Based (MB) accounting reflects emissions after applying Google's clean energy contracts, such as Power Purchase Agreements (PPAs). While Google’s 100% annual renewable matching drives its MB Scope 2 emissions down near zero, its LB emissions continue to grow alongside its 37% surge in electricity demand. Reporting both is critical because MB tracks corporate procurement impact, while LB reveals the real-time carbon reality of the local grids still relying on fossil fuels during hours when carbon-free energy isn't available.
 
 ### 2.3 Risks & trade‑offs (grid & water) (≈1 paragraph)
-*Discuss siting/latency vs. carbon trade‑offs and **water** considerations (evaporative vs air/refrigerant cooling; potential **peak‑day water spikes**). Cite at least **two** sources here.*
-
+Google’s rapid AI infrastructure buildout creates sharp operational trade-offs between computing growth, local grid stability, and watershed health. On the energy side, AI data center demand is accelerating faster than regional grids can decarbonize, exposing the company to interconnection delays, regulatory bottlenecks, and reliance on Asia-Pacific supply chain grids still undersupplied with carbon-free power—which drove a 25% spike in Scope 3 emissions and forced Google to integrate over 1 GW of demand-response capacity to avoid straining local utilities during peak loads. Simultaneously, expanding data center cooling needs increases local freshwater consumption (reaching 10.9 billion gallons in 2025), creating localized water-scarcity risks in stressed watersheds where community replenishment projects (currently at 78%) lag behind immediate operational withdrawals.
 <img width="1377" height="749" alt="image" src="https://github.com/user-attachments/assets/04c5929a-a644-4a3e-baf2-29a4720664ad" />
+<img width="1379" height="741" alt="image" src="https://github.com/user-attachments/assets/67917410-4eab-454f-acb1-7ffe83f107c5" />
 
 
 ## 3) Case B — Digital platform: <Platform name>
