@@ -19,18 +19,21 @@ First, choose:
 ## 2) Case A — Data‑centre operator: <Operator name>
 
 ### 2.1 What they report (energy, carbon by scope, water)
-*Bullet the most recent **quantitative** facts the operator discloses. Include any notes on Scope 1/2/3, renewable/clean‑power strategy, and **water** (e.g., WUE or water‑reduction initiatives). Each item should end with an inline citation link.*
+14.5 million tonnes of carbon
+37% more electricity.
+But that is not the same as saying Google's climate impact fell overall. The report's own lead carbon metric, total ambition-based emissions, rose to about 14.5 million tonnes of carbon dioxide equivalent. The same report says that figure was 18% higher than 2024 and 81% above the 2019 base year.
+Google says it matched 100% of its electricity consumption with renewable energy purchases on a global annual basis for the ninth consecutive year. On its own terms, that is true. But it does not mean every Google facility ran on carbon-free electricity every hour.
 
-- Example: "Scope 2 (location‑based) trend in region X …" (source)
-- Example: "Water reporting / WUE (if published) …" (source)
 
 ### 2.2 LB vs MB in practice (2–4 sentences)
-*Explain the difference between **location‑based (LB)** and **market‑based (MB)** emissions for electricity, and why LB is the right view for **engineering choices** (region/time). If available, add one sentence referencing your operator’s cloud carbon tooling (e.g., AWS CCFT, Google Carbon Footprint, Azure Carbon Optimisation) and what it shows.*
+In practice, the distinction between "lb" and "lbs" is crucial for accurate weight measurements. "lb" is used for singular quantities, such as "1 lb of sugar," while "lbs" is used for plural quantities, like "5 lbs of flour." This distinction is important in various contexts, from cooking to science, where precise weight measurement is key. The choice between "lb" and "lbs" depends on the number of pounds being referred to.
+
 
 ### 2.3 Risks & trade‑offs (grid & water) (≈1 paragraph)
 *Discuss siting/latency vs. carbon trade‑offs and **water** considerations (evaporative vs air/refrigerant cooling; potential **peak‑day water spikes**). Cite at least **two** sources here.*
 
----
+<img width="1377" height="749" alt="image" src="https://github.com/user-attachments/assets/04c5929a-a644-4a3e-baf2-29a4720664ad" />
+
 
 ## 3) Case B — Digital platform: <Platform name>
 
